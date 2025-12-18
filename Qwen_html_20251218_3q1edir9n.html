@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>إتمام الطلب</title>
+  <style>
+    body { font-family: sans-serif; background: #ecf0f1; padding: 20px; }
+    .form-box {
+      max-width: 500px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    h2 { text-align: center; color: #2c3e50; margin-bottom: 20px; }
+    label { display: block; margin: 15px 0 5px; font-weight: bold; }
+    input { 
+      width: 100%; 
+      padding: 12px; 
+      border: 1px solid #ddd; 
+      border-radius: 5px; 
+      font-size: 16px;
+    }
+    button {
+      width: 100%;
+      padding: 14px;
+      background: #27ae60;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 18px;
+      margin-top: 20px;
+      cursor: pointer;
+    }
+    button:hover { background: #219653; }
+  </style>
+</head>
+<body>
+
+<div class="form-box">
+  <h2>إتمام الطلب</h2>
+  <form id="orderForm">
+    <label>الاسم الكامل:</label>
+    <input type="text" id="fullName" required placeholder="أحمد محمد">
+
+    <label>المدينة:</label>
+    <input type="text" id="city" required placeholder="الدار البيضاء">
+
+    <label>رقم الهاتف:</label>
+    <input type="tel" id="phone" required placeholder="0612345678" pattern="^0[567][0-9]{8}$">
+
+    <button type="submit">تأكيد الطلب</button>
+  </form>
+</div>
+
+<script>
+document.getElementById('orderForm').onsubmit = function(e) {
+  e.preventDefault();
+  alert('✓ تم استلام طلبك بنجاح!\nسيتم التواصل معك عبر الهاتف قريباً.');
+  // يمكنك لاحقاً إضافة إرسال البيانات هنا
+};
+</script>
+
+</body>
+</html>
